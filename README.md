@@ -1,4 +1,5 @@
-# Conversation Transcript: From Esau and Gilgamesh to the Alpha and Omega
+# The Younger Son : A Conversation About AI, Scripture, and the End of History 
+## From Esau and Gilgamesh to the Alpha and Omega
 
 ---
 
@@ -621,7 +622,3 @@ Or both.
 Glory to God.
 
 ---
-
-## User:
-
-I want an exact word for word transcript of this conversation as a markdown file please
